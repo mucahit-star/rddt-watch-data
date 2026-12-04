@@ -2,15 +2,15 @@
   "broker_execution_verified": false,
   "data_windows_synchronous": false,
   "decision": "BEKLE",
-  "generated_at_utc": "2026-12-03T23:41:19.881108+00:00",
+  "generated_at_utc": "2026-12-04T00:41:19.384038+00:00",
   "main14_count": 14,
-  "main14_source_utc": "2026-12-03T23:41:03.195593+00:00",
+  "main14_source_utc": "2026-12-04T00:41:03.008121+00:00",
   "notes": [
     "Quotes and model Greeks are UNVERIFIED; not suitable for orders.",
     "Generated from separate scan windows; not synchronous live pricing."
   ],
   "pilot50_count": 50,
-  "pilot50_latest_batch_utc": "2026-12-03T23:41:19.874334+00:00",
+  "pilot50_latest_batch_utc": "2026-12-04T00:41:19.380338+00:00",
   "quote_freshness_verified": false,
   "research_only": true,
   "rows": [
@@ -287,11 +287,11 @@
       "ema20": 11.86,
       "ema50": 12.16,
       "greeks_model_unverified": {
-        "delta": -0.60333548,
-        "gamma": 0.65794398,
+        "delta": -0.60501581,
+        "gamma": 0.66185823,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.01333104,
-        "vega_pt": 0.00646026
+        "theta_day": -0.01521325,
+        "vega_pt": 0.00603607
       },
       "last_price": 11.32,
       "market_date": "2026-12-03",
@@ -300,7 +300,7 @@
         "bid": 0.32,
         "contract_symbol": "F261211P00011500",
         "expiry": "2026-12-11",
-        "implied_volatility": 0.3496,
+        "implied_volatility": 0.3711,
         "open_interest": 1999,
         "option_volume": 1572,
         "spread_pct": 8.96,
@@ -322,11 +322,11 @@
       "ema20": 14.21,
       "ema50": 15.17,
       "greeks_model_unverified": {
-        "delta": -0.48822097,
-        "gamma": 0.39349531,
+        "delta": -0.48893261,
+        "gamma": 0.39626078,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.02449102,
-        "vega_pt": 0.0079581
+        "theta_day": -0.02789982,
+        "vega_pt": 0.0074445
       },
       "last_price": 13.48,
       "market_date": "2026-12-03",
@@ -335,7 +335,7 @@
         "bid": 0.43,
         "contract_symbol": "SOFI261211P00013500",
         "expiry": "2026-12-11",
-        "implied_volatility": 0.5078,
+        "implied_volatility": 0.5391,
         "open_interest": 1681,
         "option_volume": 1585,
         "spread_pct": 4.55,
@@ -452,11 +452,11 @@
       "ema20": 49.18,
       "ema50": 51.45,
       "greeks_model_unverified": {
-        "delta": -0.48489259,
-        "gamma": 0.17489797,
+        "delta": -0.48584229,
+        "gamma": 0.17632985,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.05417121,
-        "vega_pt": 0.02802846
+        "theta_day": -0.06176421,
+        "vega_pt": 0.02622052
       },
       "last_price": 47.49,
       "market_date": "2026-12-03",
@@ -465,7 +465,7 @@
         "bid": 0.93,
         "contract_symbol": "BAC261211P00047500",
         "expiry": "2026-12-11",
-        "implied_volatility": 0.3242,
+        "implied_volatility": 0.3438,
         "open_interest": 282,
         "option_volume": 403,
         "spread_pct": 4.21,
@@ -487,11 +487,11 @@
       "ema20": 12.78,
       "ema50": 12.98,
       "greeks_model_unverified": {
-        "delta": -0.45812439,
-        "gamma": 0.45940985,
+        "delta": -0.45862359,
+        "gamma": 0.46385037,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.02074948,
-        "vega_pt": 0.00737142
+        "theta_day": -0.0235803,
+        "vega_pt": 0.00689624
       },
       "last_price": 12.55,
       "market_date": "2026-12-03",
@@ -500,7 +500,7 @@
         "bid": 0.31,
         "contract_symbol": "AAL261211P00012500",
         "expiry": "2026-12-11",
-        "implied_volatility": 0.4648,
+        "implied_volatility": 0.4922,
         "open_interest": 1467,
         "option_volume": 551,
         "spread_pct": 9.23,
@@ -560,11 +560,11 @@
       "ema20": 28.65,
       "ema50": 27.73,
       "greeks_model_unverified": {
-        "delta": 0.60027348,
-        "gamma": 0.19929479,
+        "delta": 0.6001418,
+        "gamma": 0.20072275,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.04861673,
-        "vega_pt": 0.01681281
+        "theta_day": -0.05493043,
+        "vega_pt": 0.01572831
       },
       "last_price": 29.4,
       "market_date": "2026-12-03",
@@ -573,7 +573,7 @@
         "bid": 0.89,
         "contract_symbol": "CCL261211C00029000",
         "expiry": "2026-12-11",
-        "implied_volatility": 0.4453,
+        "implied_volatility": 0.4727,
         "open_interest": 370,
         "option_volume": 266,
         "spread_pct": 14.58,
@@ -652,11 +652,11 @@
       "ema20": 74.9,
       "ema50": 85.59,
       "greeks_model_unverified": {
-        "delta": -0.4654193,
-        "gamma": 0.05205017,
+        "delta": -0.46589623,
+        "gamma": 0.052484,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.18562115,
-        "vega_pt": 0.04307091
+        "theta_day": -0.21096847,
+        "vega_pt": 0.04029331
       },
       "last_price": 73.2,
       "market_date": "2026-12-03",
@@ -665,7 +665,7 @@
         "bid": 3.0,
         "contract_symbol": "HOOD261211P00073000",
         "expiry": "2026-12-11",
-        "implied_volatility": 0.7046,
+        "implied_volatility": 0.7471,
         "open_interest": 463,
         "option_volume": 600,
         "spread_pct": 8.0,
@@ -687,11 +687,11 @@
       "ema20": 66.8,
       "ema50": 68.3,
       "greeks_model_unverified": {
-        "delta": -0.44201327,
-        "gamma": 0.11955722,
+        "delta": -0.44260857,
+        "gamma": 0.12043003,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.07816039,
-        "vega_pt": 0.03818278
+        "theta_day": -0.08915813,
+        "vega_pt": 0.03572453
       },
       "last_price": 65.34,
       "market_date": "2026-12-03",
@@ -700,7 +700,7 @@
         "bid": 1.19,
         "contract_symbol": "UBER261211P00065000",
         "expiry": "2026-12-11",
-        "implied_volatility": 0.3413,
+        "implied_volatility": 0.3623,
         "open_interest": 842,
         "option_volume": 856,
         "spread_pct": 3.31,
@@ -741,11 +741,11 @@
       "ema20": 18.0,
       "ema50": 22.41,
       "greeks_model_unverified": {
-        "delta": -0.50134993,
-        "gamma": 0.23906834,
+        "delta": -0.50208023,
+        "gamma": 0.24080987,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.04068353,
-        "vega_pt": 0.0090896
+        "theta_day": -0.04628203,
+        "vega_pt": 0.00850248
       },
       "last_price": 15.39,
       "market_date": "2026-12-03",
@@ -754,7 +754,7 @@
         "bid": 0.74,
         "contract_symbol": "HIMS261211P00015500",
         "expiry": "2026-12-11",
-        "implied_volatility": 0.7324,
+        "implied_volatility": 0.7773,
         "open_interest": 173,
         "option_volume": 66,
         "spread_pct": 6.54,
@@ -776,11 +776,11 @@
       "ema20": 6.31,
       "ema50": 7.62,
       "greeks_model_unverified": {
-        "delta": -0.54202589,
-        "gamma": 0.42708153,
+        "delta": -0.54339837,
+        "gamma": 0.43139116,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.02263591,
-        "vega_pt": 0.00341832
+        "theta_day": -0.02564354,
+        "vega_pt": 0.00319636
       },
       "last_price": 5.82,
       "market_date": "2026-12-03",
@@ -789,7 +789,7 @@
         "bid": 0.48,
         "contract_symbol": "MARA261211P00006000",
         "expiry": "2026-12-11",
-        "implied_volatility": 1.0781,
+        "implied_volatility": 1.1406,
         "open_interest": 3703,
         "option_volume": 2247,
         "spread_pct": 6.06,
@@ -811,11 +811,11 @@
       "ema20": 17.8,
       "ema50": 17.68,
       "greeks_model_unverified": {
-        "delta": 0.51378826,
-        "gamma": 0.15584018,
+        "delta": 0.51316608,
+        "gamma": 0.15702114,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.06479428,
-        "vega_pt": 0.01204737
+        "theta_day": -0.07336107,
+        "vega_pt": 0.01126987
       },
       "last_price": 20.41,
       "market_date": "2026-12-03",
@@ -824,7 +824,7 @@
         "bid": 1.0,
         "contract_symbol": "RIOT261211C00020500",
         "expiry": "2026-12-11",
-        "implied_volatility": 0.8467,
+        "implied_volatility": 0.8984,
         "open_interest": 720,
         "option_volume": 181,
         "spread_pct": 7.69,
@@ -846,11 +846,11 @@
       "ema20": 6.09,
       "ema50": 7.95,
       "greeks_model_unverified": {
-        "delta": -0.61327967,
-        "gamma": 0.38680789,
+        "delta": -0.6146486,
+        "gamma": 0.38886805,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.0232249,
-        "vega_pt": 0.00317889
+        "theta_day": -0.02640677,
+        "vega_pt": 0.0029705
       },
       "last_price": 5.61,
       "market_date": "2026-12-03",
@@ -859,7 +859,7 @@
         "bid": 0.63,
         "contract_symbol": "CLSK261211P00006000",
         "expiry": "2026-12-11",
-        "implied_volatility": 1.1914,
+        "implied_volatility": 1.2656,
         "open_interest": 639,
         "option_volume": 395,
         "spread_pct": 7.63,
@@ -938,11 +938,11 @@
       "ema20": 2.82,
       "ema50": 3.18,
       "greeks_model_unverified": {
-        "delta": -0.47813801,
-        "gamma": 1.76610408,
+        "delta": -0.47886439,
+        "gamma": 1.79626529,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.00547464,
-        "vega_pt": 0.00147433
+        "theta_day": -0.00617027,
+        "vega_pt": 0.00137925
       },
       "last_price": 2.5,
       "market_date": "2026-12-03",
@@ -951,7 +951,7 @@
         "bid": 0.09,
         "contract_symbol": "NIO261211P00002500",
         "expiry": "2026-12-11",
-        "implied_volatility": 0.6094,
+        "implied_volatility": 0.6406,
         "open_interest": 3224,
         "option_volume": 261,
         "spread_pct": 10.53,
@@ -1068,11 +1068,11 @@
       "ema20": 91.15,
       "ema50": 98.55,
       "greeks_model_unverified": {
-        "delta": -0.46280599,
-        "gamma": 0.07364561,
+        "delta": -0.46341804,
+        "gamma": 0.07422592,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.12925289,
-        "vega_pt": 0.05131341
+        "theta_day": -0.14722328,
+        "vega_pt": 0.04800615
       },
       "last_price": 87.26,
       "market_date": "2026-12-03",
@@ -1081,7 +1081,7 @@
         "bid": 1.96,
         "contract_symbol": "BABA261211P00087000",
         "expiry": "2026-12-11",
-        "implied_volatility": 0.4175,
+        "implied_volatility": 0.4429,
         "open_interest": 203,
         "option_volume": 112,
         "spread_pct": 9.25,
@@ -1293,11 +1293,11 @@
       "ema20": 41.75,
       "ema50": 46.56,
       "greeks_model_unverified": {
-        "delta": -0.54007166,
-        "gamma": 0.12725841,
+        "delta": -0.54120214,
+        "gamma": 0.12822069,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.07475787,
-        "vega_pt": 0.02440464
+        "theta_day": -0.08509281,
+        "vega_pt": 0.02282181
       },
       "last_price": 41.53,
       "market_date": "2026-12-03",
@@ -1306,7 +1306,7 @@
         "bid": 1.52,
         "contract_symbol": "SLV261211P00042000",
         "expiry": "2026-12-11",
-        "implied_volatility": 0.5073,
+        "implied_volatility": 0.5381,
         "open_interest": 462,
         "option_volume": 188,
         "spread_pct": 6.98,
@@ -1328,11 +1328,11 @@
       "ema20": 344.24,
       "ema50": 360.58,
       "greeks_model_unverified": {
-        "delta": -0.10348922,
-        "gamma": 0.01202055,
+        "delta": -0.10176926,
+        "gamma": 0.01199343,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.18841917,
-        "vega_pt": 0.08542515
+        "theta_day": -0.21564387,
+        "vega_pt": 0.07813069
       },
       "last_price": 342.82,
       "market_date": "2026-12-03",
@@ -1341,7 +1341,7 @@
         "bid": 0.89,
         "contract_symbol": "GLD261210P00325000",
         "expiry": "2026-12-10",
-        "implied_volatility": 0.3153,
+        "implied_volatility": 0.3372,
         "open_interest": 245,
         "option_volume": 31,
         "spread_pct": 9.63,
