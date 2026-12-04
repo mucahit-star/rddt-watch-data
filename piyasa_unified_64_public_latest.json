@@ -2,15 +2,15 @@
   "broker_execution_verified": false,
   "data_windows_synchronous": false,
   "decision": "BEKLE",
-  "generated_at_utc": "2026-12-04T12:41:22.564379+00:00",
+  "generated_at_utc": "2026-12-04T13:41:22.294453+00:00",
   "main14_count": 14,
-  "main14_source_utc": "2026-12-04T12:41:02.969588+00:00",
+  "main14_source_utc": "2026-12-04T13:41:02.949699+00:00",
   "notes": [
     "Quotes and model Greeks are UNVERIFIED; not suitable for orders.",
     "Generated from separate scan windows; not synchronous live pricing."
   ],
   "pilot50_count": 50,
-  "pilot50_latest_batch_utc": "2026-12-04T12:41:22.558662+00:00",
+  "pilot50_latest_batch_utc": "2026-12-04T13:41:22.290154+00:00",
   "quote_freshness_verified": false,
   "research_only": true,
   "rows": [
@@ -1103,16 +1103,32 @@
       "daily_candle_complete": true,
       "ema20": 344.24,
       "ema50": 360.58,
-      "greeks_model_unverified": null,
+      "greeks_model_unverified": {
+        "delta": -0.48174395,
+        "gamma": 0.01353052,
+        "status": "MODEL_ESTIMATE_UNVERIFIED",
+        "theta_day": -0.81904996,
+        "vega_pt": 0.18920115
+      },
       "last_price": 342.82,
       "market_date": "2026-12-03",
-      "option_research_only_unverified": null,
+      "option_research_only_unverified": {
+        "ask": 12.8,
+        "bid": 12.5,
+        "contract_symbol": "GLD261211P00343000",
+        "expiry": "2026-12-11",
+        "implied_volatility": 0.6204,
+        "open_interest": 516,
+        "option_volume": 391,
+        "spread_pct": 2.37,
+        "strike": 343.0
+      },
       "origin": "PILOT_50",
       "put_score": 80,
       "quote_freshness_verified": false,
       "relative_volume": 1.32,
       "rsi14": 45.62,
-      "status": "TECHNICAL_WATCH_PUT",
+      "status": "WATCH_PUT",
       "ticker": "GLD",
       "trade_entry_signal": false
     },
@@ -1236,9 +1252,9 @@
     "INACTIVE_CORPORATE_ACTION": 2,
     "NO_SIGNAL": 33,
     "TECHNICAL_WATCH_CALL": 5,
-    "TECHNICAL_WATCH_PUT": 24,
+    "TECHNICAL_WATCH_PUT": 23,
     "WATCH_CALL": 0,
-    "WATCH_PUT": 0
+    "WATCH_PUT": 1
   },
   "trade_entry_signal": false,
   "universe_count": 64,
