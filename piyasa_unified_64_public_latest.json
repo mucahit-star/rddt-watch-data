@@ -2,15 +2,15 @@
   "broker_execution_verified": false,
   "data_windows_synchronous": false,
   "decision": "BEKLE",
-  "generated_at_utc": "2026-12-17T06:41:30.581908+00:00",
+  "generated_at_utc": "2026-12-17T07:41:31.616233+00:00",
   "main14_count": 14,
-  "main14_source_utc": "2026-12-17T06:41:03.935560+00:00",
+  "main14_source_utc": "2026-12-17T07:41:03.054314+00:00",
   "notes": [
     "Quotes and model Greeks are UNVERIFIED; not suitable for orders.",
     "Generated from separate scan windows; not synchronous live pricing."
   ],
   "pilot50_count": 50,
-  "pilot50_latest_batch_utc": "2026-12-17T06:41:30.576625+00:00",
+  "pilot50_latest_batch_utc": "2026-12-17T07:41:31.610025+00:00",
   "quote_freshness_verified": false,
   "research_only": true,
   "rows": [
