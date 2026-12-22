@@ -2,15 +2,15 @@
   "broker_execution_verified": false,
   "data_windows_synchronous": false,
   "decision": "BEKLE",
-  "generated_at_utc": "2026-12-22T12:41:27.477451+00:00",
+  "generated_at_utc": "2026-12-22T13:41:23.959305+00:00",
   "main14_count": 14,
-  "main14_source_utc": "2026-12-22T12:41:02.936497+00:00",
+  "main14_source_utc": "2026-12-22T13:41:02.954158+00:00",
   "notes": [
     "Quotes and model Greeks are UNVERIFIED; not suitable for orders.",
     "Generated from separate scan windows; not synchronous live pricing."
   ],
   "pilot50_count": 50,
-  "pilot50_latest_batch_utc": "2026-12-22T12:41:27.471923+00:00",
+  "pilot50_latest_batch_utc": "2026-12-22T13:41:23.951874+00:00",
   "quote_freshness_verified": false,
   "research_only": true,
   "rows": [
@@ -1103,10 +1103,26 @@
       "daily_candle_complete": true,
       "ema20": 340.31,
       "ema50": 352.47,
-      "greeks_model_unverified": null,
+      "greeks_model_unverified": {
+        "delta": -0.47646336,
+        "gamma": 0.02675849,
+        "status": "MODEL_ESTIMATE_UNVERIFIED",
+        "theta_day": -0.40544799,
+        "vega_pt": 0.18271082
+      },
       "last_price": 331.29,
       "market_date": "2026-12-21",
-      "option_research_only_unverified": null,
+      "option_research_only_unverified": {
+        "ask": 6.2,
+        "bid": 5.4,
+        "contract_symbol": "GLD261229P00331000",
+        "expiry": "2026-12-29",
+        "implied_volatility": 0.3244,
+        "open_interest": 158,
+        "option_volume": 107,
+        "spread_pct": 13.79,
+        "strike": 331.0
+      },
       "origin": "PILOT_50",
       "put_score": 85,
       "quote_freshness_verified": false,
