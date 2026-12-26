@@ -2,15 +2,15 @@
   "broker_execution_verified": false,
   "data_windows_synchronous": false,
   "decision": "BEKLE",
-  "generated_at_utc": "2026-12-25T23:41:33.989687+00:00",
+  "generated_at_utc": "2026-12-26T09:41:32.304174+00:00",
   "main14_count": 14,
-  "main14_source_utc": "2026-12-25T23:41:03.619684+00:00",
+  "main14_source_utc": "2026-12-26T09:41:04.170351+00:00",
   "notes": [
     "Quotes and model Greeks are UNVERIFIED; not suitable for orders.",
     "Generated from separate scan windows; not synchronous live pricing."
   ],
   "pilot50_count": 50,
-  "pilot50_latest_batch_utc": "2026-12-25T23:41:33.983473+00:00",
+  "pilot50_latest_batch_utc": "2026-12-26T09:41:32.298455+00:00",
   "quote_freshness_verified": false,
   "research_only": true,
   "rows": [
@@ -325,11 +325,11 @@
       "ema20": 5.54,
       "ema50": 5.5,
       "greeks_model_unverified": {
-        "delta": 0.42222366,
-        "gamma": 0.68850602,
+        "delta": 0.42107896,
+        "gamma": 0.69231335,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.00819644,
-        "vega_pt": 0.00448357
+        "theta_day": -0.00875007,
+        "vega_pt": 0.00431798
       },
       "last_price": 5.85,
       "market_date": "2026-12-24",
@@ -338,7 +338,7 @@
         "bid": 0.15,
         "contract_symbol": "SNAP270108C00006000",
         "expiry": "2027-01-08",
-        "implied_volatility": 0.4961,
+        "implied_volatility": 0.5117,
         "open_interest": 2681,
         "option_volume": 263,
         "spread_pct": 12.5,
@@ -360,11 +360,11 @@
       "ema20": 27.21,
       "ema50": 27.78,
       "greeks_model_unverified": {
-        "delta": -0.79903241,
-        "gamma": 0.1991625,
+        "delta": -0.7999493,
+        "gamma": 0.19888182,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.0116443,
-        "vega_pt": 0.01468755
+        "theta_day": -0.01266683,
+        "vega_pt": 0.01411446
       },
       "last_price": 26.71,
       "market_date": "2026-12-24",
@@ -373,7 +373,7 @@
         "bid": 1.25,
         "contract_symbol": "PFE270108P00028000",
         "expiry": "2027-01-08",
-        "implied_volatility": 0.2695,
+        "implied_volatility": 0.2793,
         "open_interest": 426,
         "option_volume": 29,
         "spread_pct": 14.81,
@@ -395,11 +395,11 @@
       "ema20": 57.64,
       "ema50": 66.46,
       "greeks_model_unverified": {
-        "delta": -0.46832335,
-        "gamma": 0.06471545,
+        "delta": -0.46875361,
+        "gamma": 0.06486358,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.08409047,
-        "vega_pt": 0.04444917
+        "theta_day": -0.09060316,
+        "vega_pt": 0.04283595
       },
       "last_price": 57.07,
       "market_date": "2026-12-24",
@@ -408,7 +408,7 @@
         "bid": 2.42,
         "contract_symbol": "INTC270108P00057000",
         "expiry": "2027-01-08",
-        "implied_volatility": 0.5498,
+        "implied_volatility": 0.5693,
         "open_interest": 232,
         "option_volume": 79,
         "spread_pct": 6.4,
@@ -449,11 +449,11 @@
       "ema20": 189.61,
       "ema50": 182.18,
       "greeks_model_unverified": {
-        "delta": 0.47595091,
-        "gamma": 0.02568496,
+        "delta": 0.47521954,
+        "gamma": 0.02575097,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.23075447,
-        "vega_pt": 0.16234349
+        "theta_day": -0.24704006,
+        "vega_pt": 0.15642051
       },
       "last_price": 208.16,
       "market_date": "2026-12-24",
@@ -462,7 +462,7 @@
         "bid": 5.2,
         "contract_symbol": "PLTR270108C00210000",
         "expiry": "2027-01-08",
-        "implied_volatility": 0.3803,
+        "implied_volatility": 0.3936,
         "open_interest": 1713,
         "option_volume": 640,
         "spread_pct": 6.51,
@@ -579,11 +579,11 @@
       "ema20": 18.37,
       "ema50": 17.77,
       "greeks_model_unverified": {
-        "delta": 0.51061631,
-        "gamma": 0.26403775,
+        "delta": 0.51002105,
+        "gamma": 0.26476763,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.02247993,
-        "vega_pt": 0.01441021
+        "theta_day": -0.02407173,
+        "vega_pt": 0.01388656
       },
       "last_price": 18.45,
       "market_date": "2026-12-24",
@@ -592,7 +592,7 @@
         "bid": 0.54,
         "contract_symbol": "NCLH270108C00018500",
         "expiry": "2027-01-08",
-        "implied_volatility": 0.418,
+        "implied_volatility": 0.4326,
         "open_interest": 267,
         "option_volume": 25,
         "spread_pct": 10.53,
@@ -671,11 +671,11 @@
       "ema20": 61.97,
       "ema50": 64.87,
       "greeks_model_unverified": {
-        "delta": -0.40428564,
-        "gamma": 0.10741956,
+        "delta": -0.40483565,
+        "gamma": 0.10772473,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.04704787,
-        "vega_pt": 0.04679034
+        "theta_day": -0.05076711,
+        "vega_pt": 0.04510377
       },
       "last_price": 61.67,
       "market_date": "2026-12-24",
@@ -684,7 +684,7 @@
         "bid": 1.05,
         "contract_symbol": "UBER270108P00061000",
         "expiry": "2027-01-08",
-        "implied_volatility": 0.2986,
+        "implied_volatility": 0.3091,
         "open_interest": 815,
         "option_volume": 245,
         "spread_pct": 10.81,
@@ -725,11 +725,11 @@
       "ema20": 14.28,
       "ema50": 18.31,
       "greeks_model_unverified": {
-        "delta": -0.40469181,
-        "gamma": 0.2504875,
+        "delta": -0.40482269,
+        "gamma": 0.25172423,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.02076871,
-        "vega_pt": 0.01006319
+        "theta_day": -0.02230611,
+        "vega_pt": 0.00969793
       },
       "last_price": 13.26,
       "market_date": "2026-12-24",
@@ -738,7 +738,7 @@
         "bid": 0.48,
         "contract_symbol": "HIMS270108P00013000",
         "expiry": "2027-01-08",
-        "implied_volatility": 0.5957,
+        "implied_volatility": 0.6152,
         "open_interest": 138,
         "option_volume": 179,
         "spread_pct": 11.76,
@@ -760,11 +760,11 @@
       "ema20": 5.08,
       "ema50": 6.32,
       "greeks_model_unverified": {
-        "delta": -0.50655367,
-        "gamma": 0.45863354,
+        "delta": -0.50704889,
+        "gamma": 0.46009728,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.01207461,
-        "vega_pt": 0.00382794
+        "theta_day": -0.01298451,
+        "vega_pt": 0.00368862
       },
       "last_price": 4.9,
       "market_date": "2026-12-24",
@@ -773,7 +773,7 @@
         "bid": 0.4,
         "contract_symbol": "MARA270108P00005000",
         "expiry": "2027-01-08",
-        "implied_volatility": 0.9063,
+        "implied_volatility": 0.9375,
         "open_interest": 1410,
         "option_volume": 175,
         "spread_pct": 7.23,
@@ -985,11 +985,11 @@
       "ema20": 87.34,
       "ema50": 84.9,
       "greeks_model_unverified": {
-        "delta": 0.5330506,
-        "gamma": 0.08394767,
+        "delta": 0.53224686,
+        "gamma": 0.0841514,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.07228925,
-        "vega_pt": 0.07017836
+        "theta_day": -0.0773037,
+        "vega_pt": 0.06763676
       },
       "last_price": 90.13,
       "market_date": "2026-12-24",
@@ -998,7 +998,7 @@
         "bid": 2.01,
         "contract_symbol": "PDD270108C00090000",
         "expiry": "2027-01-08",
-        "implied_volatility": 0.2683,
+        "implied_volatility": 0.2778,
         "open_interest": 608,
         "option_volume": 71,
         "spread_pct": 0.5,
@@ -1020,11 +1020,11 @@
       "ema20": 86.28,
       "ema50": 92.3,
       "greeks_model_unverified": {
-        "delta": -0.45854075,
-        "gamma": 0.06359897,
+        "delta": -0.45910798,
+        "gamma": 0.06375629,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.08387514,
-        "vega_pt": 0.06627841
+        "theta_day": -0.09046393,
+        "vega_pt": 0.06387692
       },
       "last_price": 85.29,
       "market_date": "2026-12-24",
@@ -1033,7 +1033,7 @@
         "bid": 2.14,
         "contract_symbol": "BABA270108P00085000",
         "expiry": "2027-01-08",
-        "implied_volatility": 0.3735,
+        "implied_volatility": 0.3867,
         "open_interest": 100,
         "option_volume": 51,
         "spread_pct": 12.69,
@@ -1093,11 +1093,11 @@
       "ema20": 57.23,
       "ema50": 58.94,
       "greeks_model_unverified": {
-        "delta": -0.30644142,
-        "gamma": 0.14060372,
+        "delta": -0.30688446,
+        "gamma": 0.14107442,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.02932306,
-        "vega_pt": 0.03926002
+        "theta_day": -0.03165812,
+        "vega_pt": 0.03785603
       },
       "last_price": 57.11,
       "market_date": "2026-12-24",
@@ -1106,7 +1106,7 @@
         "bid": 0.51,
         "contract_symbol": "EEM270108P00056000",
         "expiry": "2027-01-08",
-        "implied_volatility": 0.2232,
+        "implied_volatility": 0.231,
         "open_interest": 102,
         "option_volume": 54,
         "spread_pct": 9.35,
@@ -1261,11 +1261,11 @@
       "ema20": 39.42,
       "ema50": 43.09,
       "greeks_model_unverified": {
-        "delta": -0.50322167,
-        "gamma": 0.13349353,
+        "delta": -0.50385291,
+        "gamma": 0.13376318,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.04032597,
-        "vega_pt": 0.02992349
+        "theta_day": -0.04350477,
+        "vega_pt": 0.02883459
       },
       "last_price": 38.3,
       "market_date": "2026-12-24",
@@ -1274,7 +1274,7 @@
         "bid": 1.3,
         "contract_symbol": "SLV270108P00038500",
         "expiry": "2027-01-08",
-        "implied_volatility": 0.3984,
+        "implied_volatility": 0.4126,
         "open_interest": 329,
         "option_volume": 106,
         "spread_pct": 3.03,
@@ -1296,11 +1296,11 @@
       "ema20": 337.96,
       "ema50": 349.98,
       "greeks_model_unverified": {
-        "delta": -0.52016417,
-        "gamma": 0.02754101,
+        "delta": -0.52126577,
+        "gamma": 0.02760744,
         "status": "MODEL_ESTIMATE_UNVERIFIED",
-        "theta_day": -0.18621687,
-        "vega_pt": 0.2594094
+        "theta_day": -0.20141464,
+        "vega_pt": 0.24993725
       },
       "last_price": 332.44,
       "market_date": "2026-12-24",
@@ -1309,7 +1309,7 @@
         "bid": 6.4,
         "contract_symbol": "GLD270108P00334000",
         "expiry": "2027-01-08",
-        "implied_volatility": 0.2222,
+        "implied_volatility": 0.23,
         "open_interest": 251,
         "option_volume": 52,
         "spread_pct": 6.06,
